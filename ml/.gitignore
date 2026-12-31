@@ -8,36 +8,41 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Virtual environments
-.venv/
-venv/
-env/
+# Local exploratory analysis scripts
+/analyze_holiday_impact.py
+/analyze_oil_impact.py
+/analyze_sales_relationships.py
+/analyze_seasonality.py
+/analyze_store_transactions.py
+/analyze_supporting_data.py
+/analyze_transaction_coverage.py
+/explore_dataset.py
+/inspect_dataset.py
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Operating system
-.DS_Store
-Thumbs.db
-
-# Raw and processed datasets
-ml/data/raw/
-ml/data/processed/
-*.zip
-
-# Generated forecasts
-ml/outputs/
-
-# Logs
-*.log
-
-# Frontend dependencies and build output
-node_modules/
-dist/
-.vercel/
-
-# IDE
-.idea/
-.vscode/
+# Intermediate exploratory reports
+/reports/daily_sales.csv
+/reports/daily_sales_oil_analysis.csv
+/reports/daily_sales_trend.png
+/reports/family_promotion_analysis.csv
+/reports/holdout_predictions.csv
+/reports/holiday_category_summary.csv
+/reports/holiday_sales_analysis.csv
+/reports/holiday_type_sales_analysis.csv
+/reports/holiday_weekday_comparison.csv
+/reports/missing_oil_dates.csv
+/reports/monthly_sales.csv
+/reports/monthly_sales_oil_analysis.csv
+/reports/monthly_seasonality.png
+/reports/monthly_seasonality_analysis.csv
+/reports/promotion_sales_comparison.csv
+/reports/refined_holiday_sales_analysis.csv
+/reports/store_holiday_calendar.csv
+/reports/store_transaction_validation.csv
+/reports/transaction_date_coverage.csv
+/reports/transaction_sales_relationship.csv
+/reports/transactions_vs_sales.png
+/reports/weekday_sales.png
+/reports/weekday_sales_analysis.csv
+/reports/within_store_holiday_comparison.csv
+/reports/within_store_weekday_holiday_comparison.csv
+/reports/yearly_sales_analysis.csv
