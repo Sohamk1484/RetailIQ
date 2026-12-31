@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Raw and processed datasets
+ml/data/raw/
+ml/data/processed/
+*.zip
+
+# Generated forecasts
+ml/outputs/
+
+# Logs
+*.log
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+.vercel/
+
+# IDE
+.idea/
+.vscode/
