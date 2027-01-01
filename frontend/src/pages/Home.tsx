@@ -12,7 +12,6 @@ import {
     Sparkles,
     Store,
     TrendingUp,
-    Zap,
 } from "lucide-react";
 
 const capabilities = [
@@ -207,16 +206,6 @@ export default function Home() {
                                 </span>
                                 <span>RetailIQ platform</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <div className="floating-insight">
-                        <div className="floating-icon">
-                            <Zap size={17} />
-                        </div>
-                        <div>
-                            <strong>Machine learning</strong>
-                            <span>Demand forecasting engine</span>
                         </div>
                     </div>
                 </div>
