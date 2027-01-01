@@ -1,4 +1,3 @@
-
 import json
 import unittest
 from urllib.request import urlopen
