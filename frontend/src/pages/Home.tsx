@@ -44,8 +44,8 @@ const capabilities = [
 const highlights = [
     {
         icon: Database,
-        value: "1B+",
-        label: "Historical sales records",
+        value: "1.07B",
+        label: "Historical sales units",
     },
     {
         icon: Store,
