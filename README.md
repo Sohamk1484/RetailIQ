@@ -1,9 +1,14 @@
-
 # RetailIQ — Retail Sales Intelligence & Forecasting
 
 RetailIQ is an end-to-end retail analytics and machine-learning forecasting platform. It combines historical sales intelligence, multi-step sales forecasting, a REST API, and an interactive analytics dashboard.
 
-The project is built around the [Corporación Favorita Grocery Sales Forecasting](https://www.kaggle.com/competitions/store-sales-time-series-forecasting) dataset.
+The project is built around the Corporación Favorita Grocery Sales Forecasting dataset.
+
+## Application Preview
+
+![RetailIQ Executive Dashboard](frontend/public/dashboard-preview.png)
+
+*Executive dashboard showcasing historical retail sales analytics and forecasting insights.*
 
 ## Project Overview
 
@@ -45,6 +50,7 @@ These results are reported separately to avoid presenting validation performance
 ## Features
 
 ### Executive Dashboard
+
 - Historical sales overview
 - Average daily sales
 - Store and product-family performance rankings
@@ -53,6 +59,7 @@ These results are reported separately to avoid presenting validation performance
 - Model performance indicators
 
 ### Sales Forecast
+
 - Store-level and product-family filtering
 - Configurable forecast horizon
 - Daily predicted sales
@@ -60,11 +67,13 @@ These results are reported separately to avoid presenting validation performance
 - Model evaluation metrics
 
 ### Store Insights
+
 - Store-level historical sales rankings
 - Forecast sales comparisons
 - Store performance summaries
 
 ### Model Insights
+
 - Model architecture and methodology
 - Evaluation metrics
 - Dataset and forecast coverage
@@ -96,25 +105,25 @@ These results are reported separately to avoid presenting validation performance
 
 ```text
 Historical Retail Dataset
-          |
-          v
+         |
+         v
 Data Preparation & Feature Engineering
-          |
-          v
+         |
+         v
 Time-Based Model Training
-          |
-          v
+         |
+         v
 LightGBM Forecasting Model
-          |
-          v
+         |
+         v
 Recursive 16-Day Forecast Generation
-          |
-          v
+         |
+         v
 Forecast CSV ------------------+
                                |
 Historical Analytics           |
-          |                    |
-          v                    v
+         |                     |
+         v                     v
 SQLite Analytics Database   FastAPI Backend
                                |
                                v
@@ -159,7 +168,9 @@ The independent holdout evaluates a 16-day forecast from the historical dataset.
 
 WAPE is calculated as:
 
-`sum(abs(actual - prediction)) / sum(abs(actual)) * 100`
+```text
+sum(abs(actual - prediction)) / sum(abs(actual)) * 100
+```
 
 ## Dataset and Forecast Coverage
 
@@ -188,6 +199,8 @@ RetailIQ/
 │   └── build_analytics_db.py
 │
 ├── frontend/
+│   ├── public/
+│   │   └── dashboard-preview.png
 │   ├── src/
 │   ├── package.json
 │   └── vite.config.ts
